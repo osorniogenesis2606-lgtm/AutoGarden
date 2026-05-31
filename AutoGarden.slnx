@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="../Users/osorn/OneDrive/Documentos/Proyectos c# poo/AutoGardenSetup/AutoGardenSetup.vdproj" Type="Installer">
+    <Build />
+  </Project>
+  <Project Path="AutoGarden.csproj" />
+</Solution>
