@@ -20,6 +20,7 @@ namespace AutoGarden
         private void comboBox1_SelectedIndexChanged(object sender, EventArgs e)
         {
             string medicina = comboBox1.SelectedItem.ToString();
+
             switch (medicina) 
             {
                 case "Manzanilla": lblInformacion.Text = "Humedad ideal: 50% - 70%\n" +

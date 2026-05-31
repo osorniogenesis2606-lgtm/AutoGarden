@@ -16,9 +16,7 @@ namespace AutoGarden
             InitializeComponent();
         }
 
-        private void FrmClasificacionPlanta_Load(
-            object sender,
-            EventArgs e)
+        private void FrmClasificacionPlanta_Load(object sender,EventArgs e)
         {
             cmbTipoPlanta.Items.Clear();
 
@@ -42,16 +40,12 @@ namespace AutoGarden
 
         }
 
-        private void btnFinalizarRegistro_Click(
-            object sender,
-            EventArgs e)
+        private void btnFinalizarRegistro_Click(object sender,EventArgs e)
         {
-            //MessageBox.Show(
-            // "Clasificación registrada");
-
             try
             {
                 // Verificar si el usuario seleccionó una planta
+
                 if (cmbTipoPlanta.SelectedIndex == -1)
                 {
                     MessageBox.Show(
@@ -77,16 +71,9 @@ namespace AutoGarden
                     MessageBoxButtons.OK,
                     MessageBoxIcon.Error);
             }
-
-
-
-
-
         }
 
-        private void label1_Click(
-            object sender,
-            EventArgs e)
+        private void label1_Click(object sender,EventArgs e)
         {
 
         }

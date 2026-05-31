@@ -1,6 +1,6 @@
 ﻿namespace AutoGarden
 {
-    partial class Form1
+    partial class MenuAutoGarden
     {
         /// <summary>
         ///  Required designer variable.
@@ -28,7 +28,7 @@
         /// </summary>
         private void InitializeComponent()
         {
-            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(Form1));
+            System.ComponentModel.ComponentResourceManager resources = new System.ComponentModel.ComponentResourceManager(typeof(MenuAutoGarden));
             menuStrip1 = new MenuStrip();
             iNVERNADEROSToolStripMenuItem = new ToolStripMenuItem();
             lOCALIZACIONToolStripMenuItem = new ToolStripMenuItem();

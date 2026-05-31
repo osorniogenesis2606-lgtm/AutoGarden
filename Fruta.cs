@@ -23,9 +23,6 @@ namespace AutoGarden
 
         private void Fruta_Load(object sender, EventArgs e)
         {
-
-
-
             comboBox1.Items.Add("Manzana");
             comboBox1.Items.Add("Banana");
             comboBox1.Items.Add("Naranja");
@@ -57,13 +54,8 @@ namespace AutoGarden
             comboBox1.Items.Add("Chabacano");
             comboBox1.Items.Add("Zarzamora");
 
-
-
-
-
         }
 
-        //private int indiceControl = 0;
 
         private void timer1_Tick(object sender, EventArgs e)
         {

@@ -7,8 +7,6 @@ using System.Drawing;
 using System.IO;
 using System.Text;
 using System.Windows.Forms;
-using Xceed.Words.NET;
-// Elimina o comenta la línea de Xceed e introduce esta:
 using Xceed.Document.NET;
 using Xceed.Words.NET;
 
@@ -37,7 +35,7 @@ namespace AutoGarden
 
             if (save.ShowDialog() == DialogResult.OK)
             {
-                // Usando Novacode, esta línea ya no pedirá ninguna licencia
+                
                 using (DocX doc = DocX.Create(save.FileName))
                 {
                     doc.InsertParagraph("REPORTE DE PLANTAS")
@@ -48,23 +46,15 @@ namespace AutoGarden
                     {
                         doc.InsertParagraph(". " + item);
                     }
-
-                    // Es una buena práctica guardar explicitamente el documento
                     doc.Save();
                 }
 
                 MessageBox.Show("Documento creado con éxito.");
             }
-
-
-
-
         }
 
         private void btnAbrir_Click(object sender, EventArgs e)
         {
-
-
             OpenFileDialog openFile = new OpenFileDialog();
             openFile.Filter = "Documentos de Word|*.docx";
             openFile.Title = "Selecciona el reporte de AutoGarden";
@@ -85,16 +75,17 @@ namespace AutoGarden
 
                     Process.Start(startInfo);
                 }
+                // -----------------------------------------------------------------------------------------
+                // PUNTO CUBIERTO: USO DE EXCEPCIONES
+                // Bloque try-catch que previene fallos al realizar operaciones con los ítems de la lista
+                // y al intentar desplegar el creador de documentos.
+                // -----------------------------------------------------------------------------------------
                 catch (Exception ex)
                 {
                     MessageBox.Show("No se pudo abrir el archivo. Detalle: " + ex.Message,
                                     "Error", MessageBoxButtons.OK, MessageBoxIcon.Error);
                 }
             }
-
-
-
-
         }
     }
 }

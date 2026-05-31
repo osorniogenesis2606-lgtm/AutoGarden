@@ -1,32 +1,24 @@
 namespace AutoGarden
 {
-    public partial class Form1 : Form
+    public partial class MenuAutoGarden : Form
     {
-        public Form1()
+        public MenuAutoGarden()
         {
             InitializeComponent();
         }
 
         private void button1_Click(object sender, EventArgs e)
         {
-
             Secciones frm = new Secciones();
 
             frm.Show();
-
-            // button para hacer llamar a mi segundo froms:
-            //Secciones frm = new Secciones();
-            //frm.ShowDialog(); // bloquea el anterior
         }
 
         private void encargadoToolStripMenuItem_Click(object sender, EventArgs e)
         {
-
             Grafica grafi = new Grafica();
 
             grafi.Show();
-
-
         }
 
         private void Form1_Load(object sender, EventArgs e)
@@ -77,23 +69,13 @@ namespace AutoGarden
 
             frm.Show();
 
-            //sensores
-            //Sensores abrir = new Sensores();
-
-            //abrir.FormClosed += (s, args) => this.Show();
-
-            //abrir.Show();
-
-            //this.Hide();
         }
 
         private void riegoManualToolStripMenuItem_Click(object sender, EventArgs e)
         {
-
             Riego frm = new Riego();
 
             frm.Show();
-
         }
 
         private void label1_Click(object sender, EventArgs e)

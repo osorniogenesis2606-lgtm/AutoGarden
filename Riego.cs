@@ -26,6 +26,12 @@ namespace AutoGarden
 
         private async void btnRegar_Click(object sender, EventArgs e)
         {
+            // -----------------------------------------------------------------------------------------
+            // PUNTO CUBIERTO: USO DE EXCEPCIONES
+            // Implementas un bloque try-catch que engloba todo el proceso interactivo y asíncrono del riego.
+            // Si la bomba virtual falla o la barra de progreso sufre un desbordamiento, el catch atrapa 
+            // la excepción para que el programa no se cierre de golpe.
+            // -----------------------------------------------------------------------------------------
             try
             {
                 // Validar que haya una opción seleccionada

@@ -11,6 +11,7 @@ namespace AutoGarden
 {
     public partial class Grafica : Form
     {
+        //GRAFICA
         public Grafica()
         {
             InitializeComponent();

@@ -216,6 +216,7 @@
             Name = "Riegoautomatico";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Riego Automatico";
+            Load += Riegoautomatico_Load;
             panel1.ResumeLayout(false);
             panel1.PerformLayout();
             panel2.ResumeLayout(false);

@@ -115,5 +115,10 @@ namespace AutoGarden
         {
 
         }
+
+        private void Notificaciones_Load(object sender, EventArgs e)
+        {
+
+        }
     }
 }

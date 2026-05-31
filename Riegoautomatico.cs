@@ -29,7 +29,7 @@ namespace AutoGarden
         private void InicializarControlador()
         {
             timer1.Interval = 1000;
-            timer1.Tick -= TimerSimulacion_Tick; // Evita duplicar el evento por si acaso
+            timer1.Tick -= TimerSimulacion_Tick; 
             timer1.Tick += TimerSimulacion_Tick;
             timer1.Start();
 
@@ -77,7 +77,7 @@ namespace AutoGarden
 
         private void ActualizarInterfaz()
         {
-            // Actualizar textos de porcentaje y estados (Cambia los nombres por tus componentes reales)
+            // Actualizar textos de porcentaje y estados 
             lblHumedadPorcentaje.Text = $"{humedadActual}%";
             progressBarHumedad.Value = humedadActual;
 
@@ -103,7 +103,7 @@ namespace AutoGarden
             {
                 lblBombaEstado.Text = "ENCENDIDA";
                 lblBombaCaudal.Text = "12 L / min";
-                // Aquí podrías iniciar una animación o cambiar la imagen de la bomba a una activa
+                
             }
             else
             {
@@ -114,17 +114,12 @@ namespace AutoGarden
         private void RegistrarLog(string mensaje)
         {
             // Simula el cuadro de "Estado del sistema" agregando la hora actual exacta
-            //string horaActual = DateTime.Now.ToString("hh:mm:ss tt");
-            // txtEstadoSistemaLog.AppendText($"[{horaActual}] {mensaje}{Environment.NewLine}");
+  
             string horaActual = DateTime.Now.ToString("hh:mm:ss tt");
             txtEstadoSistemaLog.AppendText($"[{horaActual}] {mensaje}{Environment.NewLine}");
 
             // ESTA LÍNEA HACE EL TRUCO: Fuerza al cuadro a desplazarse hacia abajo
             txtEstadoSistemaLog.ScrollToCaret();
-
-
-
-
 
         }
 
@@ -133,7 +128,7 @@ namespace AutoGarden
         /// </summary>
         private void btnIniciarRiegoAutomatico_Click(object sender, EventArgs e)
         {
-            
+
         }
 
         private void btnPausarRiego_Click(object sender, EventArgs e)
@@ -144,7 +139,7 @@ namespace AutoGarden
 
         private void btnRiegoManual_Click(object sender, EventArgs e)
         {
-            
+
         }
 
         private void btnIniciarRiegoAutomatico_Click_1(object sender, EventArgs e)
@@ -156,7 +151,7 @@ namespace AutoGarden
 
         private void btnDetenerRiego_Click(object sender, EventArgs e)
         {
-            
+
         }
 
         private void btnRiegoManual_Click_1(object sender, EventArgs e)
@@ -166,6 +161,11 @@ namespace AutoGarden
 
             frm.Show();
 
+
+        }
+
+        private void Riegoautomatico_Load(object sender, EventArgs e)
+        {
 
         }
     }

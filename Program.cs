@@ -6,10 +6,10 @@ namespace AutoGarden
         static void Main()
         {
             Application.EnableVisualStyles();
+
             Application.SetCompatibleTextRenderingDefault(false);
 
-            // Inicia directamente el formulario principal
-            //Application.Run(new Form1());
+            //INCIA CON MI SPLASH
             Application.Run(new Splash());
         }
     }

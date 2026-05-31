@@ -4,10 +4,9 @@ using System.Text;
 
 namespace AutoGarden
 {
+    //CLASE PRINCIPAL DE MI PROYECTO AUTOGARDEN
     internal class GestionPlanta
     {
-
-       
             // PROPIEDADES
             public string Nombre { get; set; }
             public string Tipo { get; set; }
@@ -16,12 +15,10 @@ namespace AutoGarden
             public string PhIdeal { get; set; }
 
             // LISTA PRINCIPAL
-            public static List<GestionPlanta> lstPlantas =
-                new List<GestionPlanta>();
-
-
+            public static List<GestionPlanta> lstPlantas = new List<GestionPlanta>();
             // MÉTODO AGREGAR
-            public void AgregarPlanta(
+ 
+        public void AgregarPlanta(
                 TextBox txtNombre,
                 TextBox txtTipo,
                 TextBox txtTemperatura,
@@ -45,8 +42,14 @@ namespace AutoGarden
                     return;
                 }
 
-                // CREAR OBJETO
-                GestionPlanta planta = new GestionPlanta();
+            // CREAR OBJETO
+            // -----------------------------------------------------------------------------------------
+            // PUNTO CUBIERTO: INSTANCIACIÓN DE CLASES PROPIAS PARA RESOLVER TU PROBLEMA
+            // Aquí estás instanciando un objeto ('planta') de la misma clase 'GestionPlanta'.
+            // Cada vez que se presiona el botón agregar, se reserva un espacio en memoria para guardar
+            // los atributos específicos de una planta.
+            // -----------------------------------------------------------------------------------------
+            GestionPlanta planta = new GestionPlanta();
 
                 planta.Nombre = txtNombre.Text;
                 planta.Tipo = txtTipo.Text;
@@ -63,8 +66,6 @@ namespace AutoGarden
                     planta.Tipo + " | " +
                     planta.TemperaturaIdeal + "°C");
 
-               // MessageBox.Show( "Planta agregada correctamente", "AutoGarden",MessageBoxButtons.OK, MessageBoxIcon.Information);
-
                 // LIMPIAR
                 txtNombre.Clear();
                 txtTipo.Clear();
@@ -74,7 +75,6 @@ namespace AutoGarden
 
                 txtNombre.Focus();
             }
-
 
             // MÉTODO ELIMINAR
             public void EliminarPlanta(ListBox lstDatos)
@@ -103,21 +103,9 @@ namespace AutoGarden
         }
 
 
-    // CLASE HIJA
     public partial class FrmClasificacionPlanta : Form
     {
 
     }
 
-
-
 }
-
-
-
-
-
-
-
-
-

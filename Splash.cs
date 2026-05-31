@@ -38,7 +38,7 @@ namespace AutoGarden
             {
                 timer1.Stop();
 
-                Form1 abrir = new Form1();
+                MenuAutoGarden abrir = new MenuAutoGarden();
                 abrir.Show();
 
                 this.Hide();

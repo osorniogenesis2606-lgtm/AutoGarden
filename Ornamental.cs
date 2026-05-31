@@ -28,6 +28,7 @@ namespace AutoGarden
         private void comboBox1_SelectedIndexChanged(object sender, EventArgs e)
         {
             string flor = comboBox1.SelectedItem.ToString();
+
             switch (flor)
             { 
             case "Rosa":

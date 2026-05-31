@@ -179,7 +179,7 @@
             button11.Name = "button11";
             button11.Size = new Size(395, 55);
             button11.TabIndex = 11;
-            button11.Text = "🌵 Cactus y Suculentas";
+            button11.Text = "🌵 Captus y Suculentas";
             button11.UseVisualStyleBackColor = false;
             // 
             // button12

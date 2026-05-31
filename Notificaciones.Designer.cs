@@ -109,7 +109,7 @@
             button1.BackColor = Color.FromArgb(192, 255, 192);
             button1.Font = new Font("Segoe UI", 13.8F, FontStyle.Bold | FontStyle.Italic, GraphicsUnit.Point, 0);
             button1.ForeColor = Color.Green;
-            button1.Location = new Point(224, 746);
+            button1.Location = new Point(204, 698);
             button1.Name = "button1";
             button1.Size = new Size(149, 46);
             button1.TabIndex = 3;
@@ -367,6 +367,7 @@
             Name = "Notificaciones";
             StartPosition = FormStartPosition.CenterScreen;
             Text = "Notificaciones";
+            Load += Notificaciones_Load;
             ((System.ComponentModel.ISupportInitialize)pictureBox1).EndInit();
             groupBoxNotificacion.ResumeLayout(false);
             groupBoxNotificacion.PerformLayout();

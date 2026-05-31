@@ -27,7 +27,7 @@ namespace AutoGarden
 
         private void button3_Click(object sender, EventArgs e)
         {
-
+        //BOTON DE MI SECCION DE PLANTAS MEDICINALES
             Medicinal medi = new Medicinal();
             medi.Show();
 
@@ -40,30 +40,35 @@ namespace AutoGarden
 
         private void button1_Click(object sender, EventArgs e)
         {
+        //BOTON DE MI SECCION DE PLANTAS ORNAMENTALES
             Ornamental ver = new Ornamental();
             ver.Show();
         }
 
         private void button7_Click(object sender, EventArgs e)
         {
+            //BOTON DE MI SECCION DE PLANTAS FRUTAS
             Fruta fruti = new Fruta();
             fruti.Show();
         }
 
         private void button4_Click(object sender, EventArgs e)
         {
+            //BOTON DE MI SECCION DE PLANTAS VERDURA
             Verdura ver = new Verdura();
             ver.Show();
         }
 
         private void button5_Click(object sender, EventArgs e)
         {
+            //BOTON DE MI SECCION DE PLANTAS CAPTUS
             Captus cap = new Captus();
             cap.Show();
         }
 
         private void button6_Click(object sender, EventArgs e)
         {
+            //BOTON DE MI SECCION DE PLANTAS VERDES
             Plantasverdes verde = new Plantasverdes();
             verde.Show();
         }
